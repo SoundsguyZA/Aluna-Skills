@@ -1,15 +1,11 @@
-# Aluna Executive — Property Edition v1.0
+# Aluna-Skills
 
-A curated, runtime-neutral skill distribution for executive assistants serving property and professional services. This is a release staging branch of Aluna-Skills, not a separate repository or access-control boundary.
+General-purpose Aluna Africa skills repository for engineering, agent workflows, research, writing, Obsidian and other personal build tools. Use SkillsOverMCP with this repository.
 
-## Contents
-Core: truth protocol, red-team fact checker, humanizer, verification before completion, adaptive learning, executive operations.
-Property edition: commercial outcomes, site survey and proposal.
-No scripts, secrets, client data, private memory, legal-fortress or engineering tools.
+## Repository boundary
 
-## Release and deployment
-1. Publish only this tree to an independent repository with a default main branch. Keep licences and provenance. The upstream Aluna-Skills main branch remains the source of the original seven skills.
-2. Register the independent repository with SkillsOverMCP or another approved skill delivery mechanism. Verify discovery and retrieve each of the eight skills. Verify account compatibility before promising integration.
-3. In each customer's own account, configure their profile, permissions, private records and workspace, then run ACCEPTANCE.md. Never store client identity, documents, customer contact details or credentials in this shared distribution.
+This repository is the full personal/general library. The curated customer-facing release is maintained separately at https://github.com/Aluna-Africa/Aluna-Executive-Skills. Do not merge a curated distribution tree back into this main branch.
 
-A standalone instructions-based assistant is the fallback for accounts without custom MCP support. See DEPLOYMENT.md.
+## Recovery and validation
+
+The full library before PR #4 is retained alongside later additions, including focus and continuity, context efficiency and executive operations. The `ACCEPTANCE.md` and `DEPLOYMENT.md` files are retained from the historical executive staging release; they do not describe the whole general library. See `SKILL-SOURCES.md` for provenance. Verify complete recursive skill and support-file inventory before future merges, and verify MCP discovery separately from GitHub content. Never publish credentials or new private customer records.
