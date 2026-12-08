@@ -91,19 +91,3 @@ The protection does not extend to:
 Marking a letter "without prejudice" does not magically confer the privilege if the substance does not qualify. Conversely, the privilege can apply to letters that omit the heading if the substance qualifies.
 
 In SA practice, parties often mark letters "without prejudice save as to costs". This means the letter cannot be referred to on the merits but can be shown to the court after judgment when costs are being argued, typically as a Calderbank offer to demonstrate that the recipient should have settled and ought to bear costs.
-
-## Rib Rage Application
-
-The consulting proposal at R35k/month with 5-year evergreen term, sent to Mike Barenbrug with a 7-day response window, operates on several contract law levels:
-
-It is an offer in the technical sense. If accepted, a binding consulting agreement comes into existence. The terms must therefore be clear and complete enough that acceptance creates an enforceable contract.
-
-It is also a step in dispute escalation. Sent on the open record (not marked without prejudice), the offer and any response or non-response becomes admissible in subsequent proceedings. This is deliberate. The proposal becomes Exhibit A demonstrating that Rob attempted reasonable commercial accommodation and the controlling party refused or ignored him.
-
-The 7-day response window creates a deadline for acceptance. After 7 days the offer lapses (unless extended) and Rob is free to escalate without any imputation that he acted precipitately.
-
-The framing as "preserves shareholder rights" is critical. It signals that the consulting arrangement is in addition to, not in substitution for, Rob's shareholder entitlements. Mike cannot accept the consulting fee and later argue Rob compromised his shareholder claims by accepting it.
-
-If Mike responds with a counter-offer (different terms), that is a rejection of the original offer and a new offer. Rob is free to accept, reject, or counter again.
-
-If Mike ignores the proposal, the silence operates as constructive rejection. Silence is not acceptance in SA law (the qui tacet consentire principle is generally rejected in modern SA contract law).
