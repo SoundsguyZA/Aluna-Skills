@@ -1,6 +1,6 @@
 # SA Companies Act 71 of 2008 Reference
 
-The workhorse statute for any shareholder, director, or company governance dispute in South Africa. Rob's Rib Rage matter lives almost entirely inside this Act, supplemented by the company's MOI and any shareholders agreement.
+Read the [Companies Act and amendments](https://www.gov.za/documents/companies-act) alongside the current MOI and any applicable shareholders' agreement. Verify commencement dates and the authority relevant to the question.
 
 ## Structural Hierarchy
 
@@ -11,11 +11,11 @@ The company's Memorandum of Incorporation (MOI), which replaced the old Memorand
 Any shareholders agreement, which under section 15(7) of the Act is void to the extent it conflicts with the Act or the MOI.
 The common law, where the Act is silent.
 
-Always ask: what does the MOI say. Many disputes are won or lost on a clause buried in the MOI that one party has forgotten about. Rib Rage's MOI must be obtained and read in full before any substantive position is taken.
+Obtain the applicable MOI and check which provisions govern the contested decision.
 
 ## Directors' Duties (Sections 75 to 77)
 
-**Section 75: Personal financial interests.** A director must disclose any personal financial interest in any matter to be considered by the board. Failure to disclose can void the resolution and trigger personal liability. In a family business like Rib Rage, this section is routinely breached and rarely enforced, which makes it a powerful lever.
+**Section 75: Personal financial interests.** A director must disclose any personal financial interest in any matter to be considered by the board. Failure to disclose can void the resolution and trigger personal liability.
 
 **Section 76: Standards of directors' conduct.** Codifies the fiduciary duties:
 - Duty to act in good faith and for a proper purpose (s76(3)(a))
@@ -38,7 +38,7 @@ The "business judgement rule" in s76(4) protects a director who acted in good fa
 
 Court can order almost anything to remedy the conduct: restraining the conduct, varying the MOI, requiring the company or other shareholders to buy out the applicant's shares at a fair price determined by the court, appointing directors, varying transactions, declaring agreements void, awarding damages, or winding up the company.
 
-This is Rob's primary weapon. "Unfair disregard of interests" is a lower bar than oppression and is the practical standard most s163 applications succeed on. Conduct such as exclusion from board meetings, denial of access to financial records, payment of disproportionate remuneration to controlling family members, or refusal to pay legitimate dividends or consulting fees while the company is solvent and profitable, all fit within this section.
+Assess the alleged conduct and the impact on the applicant against the current section 163 text and case law. Gather the relevant register, governance records, decisions and agreements.
 
 **Section 164: Dissenting shareholders appraisal rights.** Triggered by specific corporate actions: amendment of the MOI affecting the shareholder's rights, fundamental transaction such as a disposal of all or greater part of assets, merger or amalgamation, or scheme of arrangement. The dissenting shareholder can demand the company purchase their shares at fair value. Strict procedural requirements; miss a step and the right is gone.
 
@@ -80,21 +80,3 @@ Founding affidavit must set out:
 The respondent files an answering affidavit. The applicant may file a replying affidavit.
 
 Time limits: there is no fixed prescription period under the Act for s163 applications, but delay can be raised as a defence (the Plascon-Evans rule applies on disputed facts, generally favouring the respondent on motion).
-
-## Rib Rage Application
-
-Apply this framework to the Rib Rage matter as follows:
-
-The starting position is that Rob is a co-founder and shareholder. His shareholding percentage must be confirmed from the CIPC records (CoR 39 / share register) and the MOI obtained. Any shareholders agreement signed at founding or thereafter must be located.
-
-If Rob has been excluded from board participation, denied access to financial records, denied legitimate consulting payments while controlling family members extract value, or had his shareholder rights effectively neutralised, the strongest claim is under section 163 for unfair disregard of his interests.
-
-The consulting proposal at R35k/month with a 5-year evergreen term, framed as preserving shareholder rights, is the open record that establishes Rob attempted to negotiate before litigating. Its rejection or being ignored becomes Exhibit A in a s163 application showing the controlling shareholders refused a reasonable commercial accommodation.
-
-The s163 remedy Rob would seek would likely be one or more of:
-- An order that the company or the other shareholders purchase his shares at a fair value determined by an independent valuer
-- An order regulating the future conduct of the company including board representation rights
-- Damages for past unfairly prejudicial conduct
-- In the alternative, winding up of the company on the just and equitable ground (section 81(1)(d)(iii) of the Act)
-
-Section 81(1)(d)(iii) winding up is the nuclear option. It is sometimes pleaded as alternative relief in a s163 application to focus the controlling shareholders' minds on a buyout, since they generally prefer to buy out the minority than face liquidation of a profitable family business.

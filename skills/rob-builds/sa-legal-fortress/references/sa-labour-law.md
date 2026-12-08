@@ -6,7 +6,7 @@ The Labour Relations Act 66 of 1995 (LRA), Basic Conditions of Employment Act 75
 
 The LRA applies to employees, defined in section 213 as anyone who works for another person and receives or is entitled to receive remuneration, or any other person who in any manner assists in carrying on or conducting the business of an employer. The Code of Good Practice on Who is an Employee and the presumption in section 200A are decisive in disguised employment cases.
 
-Independent contractors are excluded. But the courts look at substance over form. A person labelled a "consultant" but treated as an employee (controlled hours, exclusive service, integration into business, economic dependence) will be found to be an employee. This matters for Rob if any Rib Rage arrangement is dressed up as something it is not.
+Check employment status from the actual relationship and applicable statutory tests. Relevant evidence may include control over work and hours, economic dependence, integration into the business and the agreement.
 
 Directors and shareholders can simultaneously be employees, if they perform work and receive remuneration in that capacity. The fact of directorship does not exclude employee status.
 
@@ -93,12 +93,12 @@ Arbitration is more formal. Evidence is led, witnesses are called, documents are
 
 Legal representation at CCMA arbitration is restricted in misconduct and incapacity disputes. The commissioner has a discretion to allow legal representation. Otherwise the parties are represented by themselves, a co-employee, or a trade union or employers' organisation official.
 
-## Application to Rib Rage Context
 
-If Rob has at any point been an employee of Rib Rage (whether titled as director, manager, executive, or under any other label) and has been removed or constructively dismissed, the labour law remedies sit in parallel to the Companies Act remedies. The two streams must be coordinated, not run in isolation.
+## Sources to check before referral
 
-Constructive dismissal under s186(1)(e) is the relevant doctrine if Rob was made the subject of intolerable conduct designed to push him out of his employment role while leaving his shareholding theoretically intact. This includes exclusion from operational decisions he was previously entitled to participate in, withdrawal of resources or authority, public undermining, or removal of remuneration without consent.
+- [Labour Relations Act and amendments](https://www.gov.za/documents/labour-relations-act)
+- [Basic Conditions of Employment Act and amendments](https://www.gov.za/documents/basic-conditions-employment-act)
+- [Employment Equity Act and amendments](https://www.gov.za/st/documents/employment-equity-act)
+- [Referring a dispute to the CCMA](https://www.gov.za/services/services-residents/world-work/employee-rights/refer-dispute-ccma)
 
-The CCMA route has a 30 day prescription period from the date of dismissal. If Rob is contemplating constructive dismissal, the clock starts on the date he resigns or is treated as resigned. This is a hard deadline. A s163 application has no equivalent strict deadline but is subject to delay defences.
-
-The interaction between a s163 buyout claim and a constructive dismissal compensation claim is fact-specific. Compensation under the LRA is capped at 12 months remuneration. Buyout under s163 reflects fair value of the shares. They are different forms of relief and can co-exist.
+Use current Acts, rules and official forms to confirm the forum, time limit, calculation, service and any condonation requirements.
