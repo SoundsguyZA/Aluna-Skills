@@ -31,3 +31,30 @@ This branch is a staging tree only. It is not an independent security boundary, 
 
 
 The general library was restored without changing existing skill bodies. The separate executive repository is the customer distribution.
+
+## Fork inventory
+
+These skills are copied from pinned public forks with their bundled references and applicable licence notices. Existing skills with the same declared name take precedence. Native connectors, CLIs and plugin hooks require the source project's setup where the skill calls for them.
+
+| Fork | Original project | Checked-in skills | Licence |
+| --- | --- | ---: | --- |
+| [skills](https://github.com/SoundsguyZA/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) | anthropics/skills | [14](skills/misc/third-party/anthropics-skills) | Apache-2.0 plus notices |
+| [pm-claude-skills](https://github.com/SoundsguyZA/pm-claude-skills/tree/64deebf681e1438c489609f1fa7000dfb331eabe) | aakashg/pm-claude-skills | [5](skills/misc/third-party/pm-claude-skills) | MIT |
+| [superpowers](https://github.com/SoundsguyZA/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7) | obra/superpowers | [15](skills/misc/third-party/soundsguyza-superpowers) | MIT |
+| [skills-over-mcp](https://github.com/SoundsguyZA/skills-over-mcp/tree/9b95990cfcba1f9ef46f17656c580f473a9e3f9f) | spencerpauly/skills-repo | [5](skills/misc/third-party/skills-over-mcp) | MIT |
+| [i-have-adhd](https://github.com/SoundsguyZA/i-have-adhd/tree/a4335cffce3664fbbd2731f6f7f376972641a3d8) | ayghri/i-have-adhd | [1](skills/misc/third-party/i-have-adhd) | MIT |
+| [picoclaw](https://github.com/SoundsguyZA/picoclaw/tree/214b201bfaf2577a6ea53896c1bf626a63af41c6) | sipeed/picoclaw | [5](skills/misc/third-party/picoclaw) | MIT |
+| [claude-plugins-official](https://github.com/SoundsguyZA/claude-plugins-official/tree/3ffb4b4ca81f0da4ac92062bf93d7a2702abcd5a) | anthropics/claude-plugins-official | [14](skills/misc/third-party/claude-plugins-official) | Apache-2.0 |
+
+### Pinned source packages
+
+- [Anthropic Skills](https://github.com/SoundsguyZA/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) contains the upstream release and its bundled assets, including fonts, compressed templates and examples. The checked-in Apache-licensed subset is listed above. The doc-coauthoring directory has no explicit licence at this revision, so it is available through the source project.
+- [Last30Days](https://github.com/SoundsguyZA/last30days-skill/tree/7b4eb89f74979945734c6c8601ef25f78e5ce476) uses its own Python research engine and provider setup. Its source directory is pinned so the skill and its runtime can be installed together.
+
+### Source-specific setup and exclusions
+
+- The Claude plugin directory contains messaging connectors and sample plugins in addition to the licensed skills listed above. Use its native plugin setup for connectors and hooks.
+- GStack and GStack Auto use their own application setup and workflows. Context Mode uses its native MCP and is licensed under Elastic License 2.0.
+- PicoClaw's dedicated community skills fork and the Plugged.in plugin lack a redistribution licence at the checked revisions. The separately licensed PicoClaw built-in skills are included above.
+- Hermes Agent, LifeOS, Pi, VoltAgent and Coworker bundle skills with their runtimes, project-specific tooling or tests. Fabric contains its own prompt patterns. These application forks are managed through their original runtimes.
+- The Executive Skills release is independently maintained in its organisation repository.

@@ -1,9 +1,6 @@
 [submodule "skills/misc/third-party/mattpocock-skills"]
 	path = skills/misc/third-party/mattpocock-skills
 	url = https://github.com/mattpocock/skills.git
-[submodule "skills/misc/third-party/anthropics-skills"]
-	path = skills/misc/third-party/anthropics-skills
-	url = https://github.com/anthropics/skills.git
 [submodule "skills/misc/third-party/vercel-labs-skills"]
 	path = skills/misc/third-party/vercel-labs-skills
 	url = https://github.com/vercel-labs/skills.git
@@ -25,6 +22,9 @@
 [submodule "skills/misc/third-party/huggingface-skills"]
 	path = skills/misc/third-party/huggingface-skills
 	url = https://github.com/huggingface/skills.git
-[submodule "skills/misc/third-party/soundsguyza-superpowers"]
-	path = skills/misc/third-party/soundsguyza-superpowers
-	url = https://github.com/SoundsguyZA/superpowers.git
+[submodule "sources/anthropics-skills"]
+	path = sources/anthropics-skills
+	url = https://github.com/SoundsguyZA/skills.git
+[submodule "sources/last30days-skill"]
+	path = sources/last30days-skill
+	url = https://github.com/SoundsguyZA/last30days-skill.git
