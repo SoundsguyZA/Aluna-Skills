@@ -58,3 +58,10 @@ These skills are copied from pinned public forks with their bundled references a
 - PicoClaw's dedicated community skills fork and the Plugged.in plugin lack a redistribution licence at the checked revisions. The separately licensed PicoClaw built-in skills are included above.
 - Hermes Agent, LifeOS, Pi, VoltAgent and Coworker bundle skills with their runtimes, project-specific tooling or tests. Fabric contains its own prompt patterns. These application forks are managed through their original runtimes.
 - The Executive Skills release is independently maintained in its organisation repository.
+
+### Access from Aluna Skills
+
+Use the existing Aluna Skills MCP connection for the checked-in skills and the following source-backed entry points. Their pinned package files are retrieved as needed. A host that runs scripts needs the runtime specified by the source skill.
+
+- Anthropic Canvas Design, Claude API, Theme Factory and Web Artifacts Builder use the matching directories in the pinned Anthropic Skills source.
+- Last30Days uses Python 3.12 or newer and the pinned Last30Days research engine. Source coverage depends on the host's available providers.
