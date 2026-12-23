@@ -14,6 +14,11 @@ This is an event-driven workflow. No heartbeat, model retraining or automatic pe
 5. Obtain owner approval for standing changes. Keep core permission and safety boundaries intact. Save to an authorised private store or propose a sanitised change to the shared skills repository; read back before claiming persistence. Never write client records to a public repo. If storage unavailable, provide a portable record.
 6. Retrieve approved relevant skills before similar work; review when facts, sources, requirements or dependencies change. Preserve incident history and superseded versions. Track recurrence and escalate serious repeated failures.
 
+## Repeated failures and trust repair
+- Record the cumulative user-visible effect separately from individual defects. Classify repeated failure, unsupported assurance and avoidable user rework as trust-impacting incidents; track recurrence and time to actual correction, not apologies or agreement.
+- If feedback identifies an unhelpful response pattern, change the next action immediately where possible. Preserve applicable safety and permission boundaries. Do not promise permanent behaviour change from a memory write.
+- For behavioural changes, predefine observable pass/fail criteria; compare baseline and candidate using fresh agents and synthetic unseen tasks, with ordinary, adversarial and non-trigger controls. Record exact results and limitations. Do not merge solely on a desk review or a same-agent self-rating.
+
 ## Acceptance scenarios
 - User corrects name spelling: update deliverable, test exact spelling and unrelated names, propose narrow correction; do not claim saved unless verified.
 - Customer rejects a price: record objection, investigate alternatives without concluding price was objectively wrong.
